@@ -1,11 +1,12 @@
 {
- "official_73_md5": "4a7eef7380b644519fe1901c916f8049",
+ "official_73_md5": "3d5392e70dcbbc93675b371f2b81051d",
  "new_pages": [
   "7-3",
   "7-3a",
   "7-3b",
   "7-3c",
-  "7-3g"
+  "7-3g",
+  "7-3h"
  ],
  "changelog_dates": {
   "jinx": [
@@ -29,11 +30,11 @@
    "7.3A"
   ],
   "hwei": [
-   "15 OCT 2026",
-   "7.3B"
+   "09 DEC 2026",
+   "7.3H"
   ]
  },
- "last_check": "2026-12-09T04:32:15",
+ "last_check": "2026-12-09T22:50:49",
  "official_73_content_md5": "67297cacada0a9021ea0577a9448ed73",
  "content_7-3": "0d56b99c75a2e71d01cd9abaf1348ace",
  "content_7-3a": "d9bb870542d04b4ce308bdbe53ea9e97",
